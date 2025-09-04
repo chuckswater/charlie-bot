@@ -1,0 +1,22 @@
+   106.9ms (setup:858): 2025-09-04 10:35:52
+   107.1ms (setup:859): /usr/bin/pipx run streamlit run reminders_app.py
+   107.1ms (setup:860): pipx version is 1.4.3
+   107.1ms (setup:861): Default python interpreter is '/usr/bin/python3'
+   108.3ms (run_package:122): ⚠️  streamlit is already on your PATH and
+    installed at /home/i7/.local/bin/streamlit.
+    Downloading and running anyway.
+   109.7ms (run_subprocess:168): running <checking pip's availability>
+   131.5ms (run_subprocess:190): stdout: ModuleSpec(name='pip', loader=<_frozen_importlib_external.SourceFileLoader object at 0x74f87cca3f20>, origin='/home/i7/.local/share/pipx/shared/lib/python3.12/site-packages/pip/__init__.py', submodule_search_locations=['/home/i7/.local/share/pipx/shared/lib/python3.12/site-packages/pip'])
+   131.6ms (run_subprocess:193): returncode: 0
+   131.6ms (needs_upgrade:78): Time since last upgrade of shared libs, in seconds: 915. Upgrade will be run by pipx if greater than 2592000.
+   131.7ms (run_subprocess:168): running <checking pip's availability>
+   151.6ms (run_subprocess:190): stdout: ModuleSpec(name='pip', loader=<_frozen_importlib_external.SourceFileLoader object at 0x757c228bd940>, origin='/home/i7/.local/share/pipx/shared/lib/python3.12/site-packages/pip/__init__.py', submodule_search_locations=['/home/i7/.local/share/pipx/shared/lib/python3.12/site-packages/pip'])
+   151.7ms (run_subprocess:193): returncode: 0
+   152.0ms (run_subprocess:168): running /home/i7/.cache/pipx/37f8dcfc2598387/bin/python -c import sysconfig; print(sysconfig.get_path('purelib'))
+   172.5ms (run_subprocess:190): stdout: /home/i7/.cache/pipx/37f8dcfc2598387/lib/python3.12/site-packages
+   172.6ms (run_subprocess:193): returncode: 0
+   173.4ms (run_package:158): Reusing cached venv /home/i7/.cache/pipx/37f8dcfc2598387
+   173.5ms (run_subprocess:168): running /home/i7/.cache/pipx/37f8dcfc2598387/bin/python -c import sysconfig; print(sysconfig.get_path('purelib'))
+   193.1ms (run_subprocess:190): stdout: /home/i7/.cache/pipx/37f8dcfc2598387/lib/python3.12/site-packages
+   193.2ms (run_subprocess:193): returncode: 0
+   193.6ms (exec_app:370): exec_app: /home/i7/.cache/pipx/37f8dcfc2598387/bin/streamlit run reminders_app.py

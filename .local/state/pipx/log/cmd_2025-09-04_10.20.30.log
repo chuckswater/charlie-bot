@@ -1,0 +1,9 @@
+   117.3ms (setup:858): 2025-09-04 10:20:30
+   117.4ms (setup:859): /usr/bin/pipx ensurepath
+   117.5ms (setup:860): pipx version is 1.4.3
+   117.5ms (setup:861): Default python interpreter is '/usr/bin/python3'
+   117.5ms (mkdir:74): creating directory /home/i7/.local/share/pipx/venvs
+   118.2ms (mkdir:74): creating directory /home/i7/.local/share/man
+   119.1ms (mkdir:74): creating directory /home/i7/.cache/pipx
+   119.5ms (setup:870): Adding CACHEDIR.TAG to cache directory
+  1467.9ms (cli:932): pipx finished.
